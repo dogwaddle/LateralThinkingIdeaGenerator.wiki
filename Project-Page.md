@@ -10,4 +10,5 @@ The project is akin to [Build a Random Quote Machine](https://learn.freecodecamp
 
 * [Program in CodePen online editor](https://codepen.io/)
 * Use Bootstrap
-* Use Airtable
+* Use [Airtable](https://airtable.com/)
+   * [Airtable API](https://airtable.com/api)
