@@ -10,15 +10,7 @@ Welcome to the LateralThinkingIdeaGenerator wiki!
 ***
 
 ### Backend frameworks
-Express
-Django
-Rails
-Laravel
-Spring
+Express, Django, Rails, Laravel, Spring
 
 ### Frontend Javascript Frameworks
-Angular
-React
-Vue
-Ember
-Backbone
+Angular, React, Vue, Ember, Backbone
