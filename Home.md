@@ -4,7 +4,7 @@ Welcome to the LateralThinkingIdeaGenerator wiki!
 
  See [Web Development Tools](https://www.keycdn.com/blog/web-development-tools) for a breakdown of the different frameworks
 ### Investigate
-1. [Mobirise](https://mobirise.com/)
+1. [Mobirise](https://mobirise.com/) - not thorough enough
 2. [8b](https://8b.com/)
 
 ### Bootstrap
