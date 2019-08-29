@@ -1,4 +1,6 @@
 Welcome to the LateralThinkingIdeaGenerator wiki!
+# Switch over to Materialize
+[Getting Started](https://materializecss.com/getting-started.html)
 
 # Resources
 
